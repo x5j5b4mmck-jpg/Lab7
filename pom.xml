@@ -56,5 +56,12 @@
         <artifactId>mssql-jdbc</artifactId>
         <version>9.4.1.jre8</version>
     </dependency>
+    <!--bổ sung cho lab7 phần 2-->
+    <dependency>
+    	<groupId>com.fasterxml.jackson.core</groupId>
+    	<artifactId>jackson-databind</artifactId>
+    <version>2.15.2</version> 
+    </dependency>
+    
   </dependencies>
 </project>
